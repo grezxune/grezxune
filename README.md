@@ -7,6 +7,7 @@
   </p>
   <p>
     <a href="https://tommytreb.com"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-tommytreb.com-0f172a?style=for-the-badge" /></a>
+    <a href="https://www.grezstudios.com"><img alt="Grez Studios" src="https://img.shields.io/badge/Studio-grezstudios.com-0d9488?style=for-the-badge" /></a>
     <a href="https://tommytreb.com/resume"><img alt="Resume" src="https://img.shields.io/badge/Resume-View-0ea5e9?style=for-the-badge" /></a>
     <a href="mailto:grezxune@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Collaborate-Start%20a%20Project-22c55e?style=for-the-badge" /></a>
   </p>
@@ -24,39 +25,51 @@ I am currently collaborating with partners on **5+ active projects** using this 
 ## Snapshot
 | Metric | Value |
 |---|---:|
-| Production Apps | 7 |
-| Total Apps (Live + WIP) | 15 |
-| In Progress Apps | 8 |
+| Live Apps | 15 |
+| In Progress Apps | 3 |
+| Open Source Tools | 4 |
 | Years Experience | 15+ |
 | Nonprofits Supported | 5 |
 
-## Production Apps
+## Live Apps
 | Product | What It Does | Stack |
 |---|---|---|
+| [Docket](https://docket-tasks.com) | Task manager for teams that run Getting Things Done. One list per person, one owner per action, and an MCP server for AI agents | Next.js, Convex, Auth.js, MCP |
+| [Estate Bookkeeper](https://estatebookkeeper.com) | Double-entry bookkeeping for estate and trust attorneys, with the reports courts expect. Built with an attorney partner | Next.js, Convex, Auth.js, Stripe, AWS S3 |
+| [Quest Scribe](https://quest-scribe.com) | A home for a D&D campaign: live session transcripts and recaps, the world's lore, combat, and maps | Next.js, Convex, Auth.js, Stripe, MCP |
+| [PlayFree](https://playfree.ai) | Group polls, venue discovery, and leagues for bar games, so nobody misses a free game night | Next.js, Convex, Auth.js, Google Maps |
+| [ShootLine](https://archershoot.club) | Archery shoot management: signups, flighting, brackets, and live scoring from the line | Next.js, Convex, Auth.js, MCP |
+| [Hallowed](https://hallowed.team) | Each season a team answers a few questions, and the answers become a page in the team's keepsake book | Next.js, Convex, Better Auth |
+| [townfile](https://townfile.vercel.app) | Look up any US municipality. Profiles show the budget, officials, elections, and council decisions, each fact linked to its source | Next.js, Convex |
+| [Hearth](https://games.tommytreb.com) | Party games where every phone is a controller. One room code, no account needed | Next.js, Convex, Auth.js |
+| [Get Movin'](https://getmovin.health) | Team wellness challenges with activity logging, leaderboards, and prize drawings | Next.js, Convex, Auth.js, Resend |
+| [Sizably](https://sizably.io) | Share sizes, wish lists, and favorite brands with family, and choose who sees each detail | Next.js, Convex, Auth.js, Stripe |
+| [Dragon Camp Co.](https://dragons.camp) | Camper rentals delivered and set up at your campsite, plus a private workspace for the owners | Next.js, Convex, Better Auth |
+| [Hometown Giveback](https://www.hometowngivebackwi.org) | Central Wisconsin transfer of wealth initiative. A county map and a ZIP lookup point residents to their community foundation | Next.js, Sanity |
+| [The Dormie Challenge](https://runthedormie.com) | 6-hour and 12-hour ultra marathon for the Steps & Strides nonprofit, with results from every year | Next.js, Tailwind |
+| [Balance Point](https://stevens-point-budget-builder.vercel.app) | Independent concept where residents try to close Stevens Point's 2028 budget gap with their own cuts and revenue | Next.js, Convex |
 | [Kindred Journal](https://kindredjournal.com) | Family memory platform for preserving letters, milestones, photos, and voice notes | Next.js, Convex, Auth.js, Stripe, Resend |
-| [Play Free](https://playfree.io) | Discovers venues with free games and community-verified listings | Next.js, Convex, Auth.js, Google Maps |
-| [Archer Shoot Club](https://archershoot.club) | Archery club management with live scoring and spectator leaderboards | Next.js, Convex, Auth.js, Stripe |
-| [Get Movin](https://getmovin.health) | Team wellness platform with challenges, leaderboards, and analytics | Next.js, tRPC, Drizzle, PostgreSQL |
-| [Sizably](https://sizably.io) | Social size profiles with AI gift suggestions | Next.js, Convex, Auth.js, Stripe |
-| [The Dormie](https://runthedormie.com) | Event platform for Steps & Strides nonprofit race operations | Next.js, TypeScript, Tailwind |
-| [Someone Date Kevin](https://someonedatekevin.com) | AI-assisted microsite with enrichment and notifications | Next.js, Convex, OpenAI, Tavily, Resend |
 
 ## In Progress
-| Product | Status | Brief |
-|---|---|---|
-| Jacoby Cuesmith | In Progress | Premium custom cue configurator with complex pricing logic |
-| Our Ledger | In Progress | Intelligent budgeting SaaS for households and businesses |
-| Quest Scribe | In Progress | AI-powered campaign manager for tabletop RPG worldbuilding |
-| Little Rafters Reading | In Progress | Gamified youth literacy tracker for baseball community program |
-| Wisconsin Rapids Rafters Site | In Progress | Full platform rewrite for fan engagement and digital commerce |
-| Estate Bookkeeper | In Progress | Estate and trust accounting SaaS built with an attorney partner |
-| Sign Tracker | In Progress | Family ASL learning progress platform with secure sharing workflows |
-| Workflow Studio | In Progress | Desktop automation studio for human-like no-code workflows ([Repo](https://github.com/grezxune/workflow-studio) · [Releases](https://github.com/grezxune/workflow-studio/releases)) |
+| Product | Brief |
+|---|---|
+| Jacoby Custom Cues | Storefront and cue configurator for a custom cue maker, a shop-floor system for orders, repairs, and the time clock, and sites for the shop's pool hall and tournament |
+| Steps & Strides | Public site, three race sites, and a staff dashboard for a volunteer-run running nonprofit, on one component library and one Convex backend |
+| Village of Whiting | Municipal site rebuild. The code, agendas, and minutes become searchable pages, and residents can ask a question and get an answer with citations |
+
+## Open Source
+| Project | What It Does |
+|---|---|
+| [Workflow Studio](https://github.com/grezxune/workflow-studio) | Desktop app for no-code automations with human-like mouse movement, image detection, and global hotkeys ([Releases](https://github.com/grezxune/workflow-studio/releases)) |
+| [ai-tools](https://github.com/grezxune/ai-tools) | Rules and skills for Claude Code and Codex, built to stay small |
+| [aws-kit](https://github.com/grezxune/aws-kit) | A CLI for agents that creates AWS accounts and provisions AWS resources for each project |
+| [site-crawler](https://github.com/grezxune/site-crawler) | Crawls one website, saves the HTML, and writes a site health report |
 
 ## Experience
-- **Marriott International** — Senior Software Engineer (enterprise GraphQL systems)
-- **Swoop Connect** — Senior Software Engineer (startup velocity + mobile shipping)
-- **American Poolplayers Association** — Software Engineer (GraphQL platform serving 250k+ users)
+- **Marriott International**, Director of AI Engineering. I help teams across Marriott use AI in their apps safely and efficiently. I joined in 2024 as a Senior Software Engineer on GraphQL systems for reservations and loyalty.
+- **Grez Studios**, Founder. A small studio that builds and runs web apps for small teams.
+- **Swoop Connect**, Senior Software Engineer (startup velocity + mobile shipping)
+- **American Poolplayers Association**, Software Engineer (GraphQL platform serving 250k+ users)
 
 ## Community Impact
 I build and support technical infrastructure for local organizations:
@@ -69,8 +82,8 @@ I build and support technical infrastructure for local organizations:
 
 ## Core Stack
 ```txt
-TypeScript • Next.js • React • GraphQL • Convex • Auth.js • Stripe
-PostgreSQL • Drizzle • Tailwind • AWS • Electron • Product Strategy
+TypeScript • Next.js • React • GraphQL • Convex • Auth.js • Better Auth • Stripe
+PostgreSQL • Sanity • Tailwind • AWS • Electron • MCP • Claude • Product Strategy
 ```
 
 ## Let's Connect
@@ -82,6 +95,7 @@ I'm also happy to answer questions about:
 - architecture decisions for modern SaaS products
 
 - Portfolio: https://tommytreb.com
+- Studio: https://www.grezstudios.com
 - Resume: https://tommytreb.com/resume
 - LinkedIn: https://linkedin.com/in/tommytreb
 - GitHub: https://github.com/grezxune
